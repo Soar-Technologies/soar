@@ -1,0 +1,108 @@
+.services {
+  position: relative;
+  overflow: hidden;
+}
+
+.services__orb {
+  width: 500px;
+  height: 500px;
+  top: 50%;
+  inset-inline-end: -200px;
+  transform: translateY(-50%);
+  opacity: 0.25;
+}
+
+.services__header {
+  margin-bottom: 64px;
+}
+
+.services__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.services__card {
+  padding: 40px;
+  position: relative;
+  overflow: hidden;
+  cursor: default;
+}
+
+.services__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 24px;
+}
+
+.services__icon--cyan {
+  background: var(--cyan-dim);
+  color: var(--cyan);
+  box-shadow: 0 0 20px var(--cyan-dim);
+}
+
+.services__icon--purple {
+  background: var(--purple-dim);
+  color: var(--purple);
+  box-shadow: 0 0 20px var(--purple-dim);
+}
+
+.services__card-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--text-primary);
+}
+
+.services__card-desc {
+  color: var(--text-secondary);
+  line-height: 1.75;
+  font-size: 0.95rem;
+}
+
+.services__card-glow {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  bottom: -80px;
+  inset-inline-end: -60px;
+  opacity: 0;
+  transition: var(--transition);
+  pointer-events: none;
+}
+
+.services__card-glow--cyan {
+  background: radial-gradient(circle, var(--cyan-glow), transparent 70%);
+}
+.services__card-glow--purple {
+  background: radial-gradient(circle, var(--purple-glow), transparent 70%);
+}
+
+.services__card:hover .services__card-glow {
+  opacity: 0.5;
+}
+
+.services__card--cyan:hover {
+  border-color: var(--border-cyan) !important;
+}
+.services__card--purple:hover {
+  border-color: var(--border-purple) !important;
+  box-shadow:
+    0 0 30px var(--purple-glow),
+    0 20px 60px rgba(0, 0, 0, 0.4) !important;
+}
+
+@media (max-width: 768px) {
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+  .services__card {
+    padding: 28px;
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "nav": {
+    "services": "Services",
+    "process": "Process",
+    "work": "Work",
+    "faq": "FAQ",
+    "cta": "Work With Us"
+  },
+  "hero": {
+    "label": "Next-Gen Technology Agency",
+    "headline1": "Elevate Your Business",
+    "headline2": "With Next-Gen Technology",
+    "desc": "We design, engineer, and deploy cutting-edge digital ecosystems — from mobile apps and admin platforms to self-service kiosks — that transform how businesses operate and how customers experience them.",
+    "cta_primary": "Start Your Project",
+    "cta_secondary": "View Our Work",
+    "stat1_label": "Platforms Delivered",
+    "stat2_label": "Uptime Guarantee",
+    "stat3_label": "Project Delivered"
+  },
+  "services": {
+    "label": "What We Do",
+    "title": "Core",
+    "title_accent": "Services",
+    "subtitle": "We craft bespoke digital solutions tailored to your unique business challenges, combining technical excellence with intuitive design.",
+    "items": {
+      "software": {
+        "title": "Custom Software Development",
+        "desc": "Full-stack applications built with modern architectures — Spring Boot backends, React frontends, and Flutter mobile apps that scale with your business."
+      },
+      "ux": {
+        "title": "UX / UI Design",
+        "desc": "Intuitive, research-driven interfaces that delight users and drive conversions. From wireframes to polished design systems."
+      },
+      "apps": {
+        "title": "Mobile & Web Apps",
+        "desc": "Cross-platform Flutter apps and high-performance React web applications. Delivered on iOS, Android, and Web simultaneously."
+      },
+      "kiosk": {
+        "title": "Kiosk & Self-Service Automation",
+        "desc": "End-to-end self-service terminal solutions — from hardware selection to custom UI — that reduce wait times and operational overhead."
+      }
+    }
+  },
+  "process": {
+    "label": "How We Work",
+    "title": "Our",
+    "title_accent": "Process",
+    "subtitle": "A transparent, collaborative process that keeps you informed and in control at every stage of your project.",
+    "items": {
+      "discovery": {
+        "title": "Discovery",
+        "desc": "We start by deeply understanding your business, users, and goals. This phase produces a detailed technical specification."
+      },
+      "design": {
+        "title": "Design",
+        "desc": "Our designers create interactive prototypes and design systems, iterating with your feedback until every pixel is perfect."
+      },
+      "engineering": {
+        "title": "Engineering",
+        "desc": "Our developers build your product functionality by functionality. We provide on-demand demos so you can review and test features in a staging environment before they are integrated into the main platform."
+      },
+      "deployment": {
+        "title": "Deployment",
+        "desc": "We handle CI/CD pipelines, server setup, App Store submissions, and post-launch monitoring to ensure a flawless release."
+      }
+    }
+  },
+  "casestudy": {
+    "label": "Featured Case Study",
+    "title": "Deep Dive: The",
+    "title_accent": "X-Burger Ecosystem",
+    "subtitle": "A comprehensive, enterprise-grade ordering platform spanning three distinct digital surfaces — designed, engineered, and deployed by Soar.",
+    "platforms": {
+      "app": "Flutter Mobile App",
+      "app_desc": "iOS & Android",
+      "admin": "React Admin Dashboard",
+      "admin_desc": "Web Platform",
+      "kiosk": "Windows Kiosk App",
+      "kiosk_desc": "Self-Service Terminal"
+    },
+    "highlights": {
+      "platforms": "Integrated Platforms",
+      "backend": "Unified Backend",
+      "realtime": "Order Management",
+      "multibranch": "Operations Support"
+    },
+    "details": {
+      "title": "An Enterprise-Grade",
+      "title_accent": "Food Ordering Ecosystem",
+      "desc": "Built from the ground up for X-Burger, we delivered a fully integrated, multi-platform ordering ecosystem. Customers order via the mobile app or in-store kiosk while the management team oversees operations in real-time through a powerful React admin dashboard — all powered by a single Spring Boot backend.",
+      "cta_apple": "App Store",
+      "cta_google": "Play Store"
+    },
+    "button": "Build Something Like This"
+  },
+  "faq": {
+    "label": "Got Questions?",
+    "title": "Frequently",
+    "title_accent": "Asked Questions",
+    "stats": {
+      "platforms": "Platforms Built",
+      "response": "Response Time",
+      "delivery": "Delivery Rate"
+    },
+    "items": {
+      "q1": {
+        "q": "What types of projects do you take on?",
+        "a": "We specialize in complex, multi-platform digital products — mobile apps (Flutter), web applications (React), backend services (Spring Boot), and self-service kiosk systems. We're best suited for businesses that need a complete, integrated technology solution rather than a single-page website."
+      },
+      "q2": {
+        "q": "How long does a typical project take?",
+        "a": "It depends on the scope. A mobile app typically takes 3-5 months from discovery to launch. A full ecosystem (like X-Burger, spanning mobile, web, and kiosk) can take 6-12 months. We always provide a detailed timeline during the discovery phase."
+      },
+      "q3": {
+        "q": "Do you offer post-launch support and maintenance?",
+        "a": "Yes. We offer ongoing support and maintenance packages. This includes bug fixes, security updates, performance monitoring, and feature additions as your business evolves."
+      },
+      "q4": {
+        "q": "What does your development process look like for a client?",
+        "a": "We provide on-demand demos for any feature under development. You can try out and review each functionality in a staging environment before it is officially added to your platform, ensuring it meets your exact requirements."
+      }
+    }
+  },
+  "cta": {
+    "label": "Let's Build Together",
+    "title": "Ready to",
+    "title_accent": "Soar?",
+    "desc": "Tell us about your project and we'll get back to you within 48 hours with a detailed proposal tailored to your vision.",
+    "contact_email": "Email Us",
+    "contact_whatsapp": "WhatsApp",
+    "contact_call": "Call Us",
+    "tagline": "Elevating businesses through technology.",
+    "nav_services": "Services",
+    "nav_process": "Our Process",
+    "nav_work": "Our Work",
+    "nav_faq": "FAQ",
+    "copyright": "© 2026 Soar. All rights reserved."
+  },
+  "features": {
+    "label": "Platform Features",
+    "title": "Everything You Need",
+    "title_accent": "In One Place",
+    "subtitle": "Integrated solutions tailor-made to grow your business and simplify your daily operations.",
+    "items": {
+      "pos": {
+        "title": "One Point for All Your Needs",
+        "desc": "One inventory for all operations, manage store and online quantities in one connected point."
+      },
+      "design": {
+        "title": "Stand Out from Competitors",
+        "desc": "Customize your store design easily and quickly to achieve excellence and leave your own mark."
+      },
+      "sales": {
+        "title": "Be the Best Seller",
+        "desc": "Due to the ease and smoothness of creating orders on the platform."
+      },
+      "logistics": {
+        "title": "Deliver Faster & Cheaper",
+        "desc": "Through direct integration with delivery companies."
+      }
+    }
+  },
+  "showcase": {
+    "ads": {
+      "label": "Efficiency",
+      "title": "Save Big on Advertising",
+      "desc": "Through various marketing features, you can achieve high efficiency and benefit from free tools to get sales.",
+      "features": ["Artificial Intelligence", "Abandoned Carts", "Advanced Discounts"]
+    },
+    "app": {
+      "label": "Expand Presence",
+      "title": "Turn Your Store into an App",
+      "desc": "At a certain stage of presence, owning an app becomes an effective tool for marketing operations.",
+      "features": ["Sales Growth", "Increased Reorder Rate", "Stronger Customer Relations"]
+    }
+  },
+  "steps": {
+    "label": "Start Selling Fast",
+    "title": "Simple Steps That Make a Difference",
+    "subtitle": "Three steps are enough for a significant transformation.",
+    "items": [
+      { "label": "Step One", "title": "Add Products" },
+      { "label": "Step Two", "title": "Customize Design" },
+      { "label": "Step Three", "title": "Prepare & Send Orders" }
+    ]
+  }
+}
+

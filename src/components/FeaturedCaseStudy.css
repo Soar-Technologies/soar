@@ -1,0 +1,559 @@
+.casestudy {
+  position: relative;
+  overflow: hidden;
+}
+
+.casestudy__orb-tl {
+  width: 500px;
+  height: 500px;
+  top: -100px;
+  inset-inline-start: -150px;
+  opacity: 0.15;
+}
+
+.casestudy__orb-br {
+  width: 400px;
+  height: 400px;
+  bottom: -100px;
+  inset-inline-end: -100px;
+  opacity: 0.15;
+}
+
+.casestudy__header {
+  margin-bottom: 56px;
+}
+
+/* Platform badges */
+.casestudy__platforms {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.casestudy__platform {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px 24px;
+  border-radius: var(--radius-md);
+  flex: 1;
+  min-width: 200px;
+  transition: var(--transition);
+}
+
+.casestudy__platform--cyan:hover {
+  border-color: var(--border-cyan);
+  box-shadow: 0 0 20px var(--cyan-dim);
+}
+.casestudy__platform--purple:hover {
+  border-color: var(--border-purple);
+  box-shadow: 0 0 20px var(--purple-dim);
+}
+
+.casestudy__platform-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+.casestudy__platform-icon--cyan {
+  background: var(--cyan-dim);
+  color: var(--cyan);
+}
+.casestudy__platform-icon--purple {
+  background: var(--purple-dim);
+  color: var(--purple);
+}
+
+.casestudy__platform-name {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+}
+.casestudy__platform-sub {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+/* Main feature card */
+.casestudy__feature {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  min-height: 600px;
+}
+
+/* Mockup area */
+.casestudy__mockup-area {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 240, 255, 0.05),
+    rgba(138, 43, 226, 0.08)
+  );
+  border-inline-end: 1px solid var(--border-glass);
+  overflow: hidden;
+  min-height: 520px;
+  padding: 48px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.casestudy__mockup-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      rgba(0, 240, 255, 0.03) 0px,
+      transparent 1px,
+      transparent 40px
+    ),
+    repeating-linear-gradient(
+      90deg,
+      rgba(0, 240, 255, 0.03) 0px,
+      transparent 1px,
+      transparent 40px
+    );
+}
+
+/* Device mockups */
+.casestudy__device {
+  position: absolute;
+}
+
+.casestudy__device--phone {
+  width: 160px;
+  inset-inline-start: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+  filter: drop-shadow(0 20px 40px rgba(0, 240, 255, 0.3));
+  position: absolute;
+}
+
+.casestudy__device--side-left {
+  width: 140px;
+  inset-inline-start: 25%;
+  top: 50%;
+  transform: translate(-50%, -45%) rotate(-8deg);
+  z-index: 3;
+  opacity: 0.6;
+  filter: blur(1px) drop-shadow(0 20px 40px rgba(0, 0, 0, 0.4));
+  position: absolute;
+}
+
+.casestudy__device--side-right {
+  width: 140px;
+  inset-inline-start: 75%;
+  top: 50%;
+  transform: translate(-50%, -45%) rotate(8deg);
+  z-index: 3;
+  opacity: 0.6;
+  filter: blur(1px) drop-shadow(0 20px 40px rgba(0, 0, 0, 0.4));
+  position: absolute;
+}
+
+@keyframes float-device {
+  0%,
+  100% {
+    transform: translateY(-50%);
+  }
+  50% {
+    transform: translateY(calc(-50% - 12px));
+  }
+}
+
+.casestudy__device--kiosk {
+  animation: float-kiosk 8s ease-in-out infinite;
+  animation-delay: -2s;
+}
+@keyframes float-kiosk {
+  0%,
+  100% {
+    transform: translateX(-20%);
+  }
+  50% {
+    transform: translateX(-20%) translateY(-12px);
+  }
+}
+
+.casestudy__device-inner {
+  background: #0d0d1f;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+/* Phone screen styles */
+.casestudy__phone-screen {
+  padding: 8px;
+  font-size: 5px;
+  background: #0a0a18;
+}
+
+.csph__notch {
+  width: 40%;
+  height: 6px;
+  background: #1a1a2e;
+  border-radius: 3px;
+  margin: 0 auto 6px;
+}
+
+.csph__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 6px;
+  font-size: 6px;
+  font-weight: 700;
+  color: #fff;
+  font-family: var(--font-heading);
+}
+
+.csph__badge {
+  background: rgba(0, 240, 255, 0.2);
+  color: var(--cyan);
+  border-radius: 3px;
+  padding: 1px 4px;
+  font-size: 4px;
+  letter-spacing: 0.05em;
+}
+
+.csph__hero-img {
+  height: 50px;
+  background: linear-gradient(135deg, #1a1a2e, #2a1a3e);
+  border-radius: 6px;
+  margin-bottom: 6px;
+  position: relative;
+  overflow: hidden;
+}
+.csph__hero-img::after {
+  content: "🍔";
+  font-size: 20px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.csph__content {
+  padding: 0 4px 4px;
+}
+.csph__chip {
+  display: inline-block;
+  background: rgba(255, 180, 0, 0.15);
+  color: #ffb400;
+  border-radius: 4px;
+  padding: 1px 4px;
+  font-size: 5px;
+  margin-bottom: 3px;
+}
+.csph__title {
+  font-weight: 700;
+  color: #fff;
+  font-size: 7px;
+  margin-bottom: 2px;
+}
+.csph__price {
+  color: var(--cyan);
+  font-size: 7px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+.csph__btn {
+  background: linear-gradient(135deg, var(--cyan), var(--purple));
+  color: #fff;
+  text-align: center;
+  border-radius: 4px;
+  padding: 4px;
+  font-size: 5px;
+  font-weight: 700;
+}
+
+/* Dashboard screen */
+.casestudy__dashboard-screen {
+  display: flex;
+  height: 200px;
+  font-size: 0;
+}
+
+.csd__sidebar {
+  width: 36px;
+  background: #0a0a18;
+  padding: 8px 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border-inline-end: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.csd__logo {
+  width: 22px;
+  height: 22px;
+  background: linear-gradient(135deg, var(--cyan), var(--purple));
+  border-radius: 5px;
+  margin-bottom: 6px;
+  font-size: 10px;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 900;
+  font-family: var(--font-heading);
+}
+
+.csd__nav-item {
+  width: 100%;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 2px;
+}
+
+.csd__main {
+  flex: 1;
+  padding: 8px;
+  background: #0d0d20;
+}
+
+.csd__topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.csd__topbar-title {
+  height: 6px;
+  width: 40%;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+.csd__topbar-badge {
+  width: 20px;
+  height: 6px;
+  background: rgba(0, 240, 255, 0.3);
+  border-radius: 3px;
+}
+
+.csd__stats {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.csd__stat-card {
+  flex: 1;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 5px;
+}
+
+.csd__table {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.csd__table-row {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 3px;
+}
+
+/* Kiosk screen */
+.casestudy__kiosk-screen {
+  padding: 8px;
+  background: #08081a;
+  font-size: 0;
+  height: 180px;
+  display: flex;
+  flex-direction: column;
+}
+
+.csk__header {
+  text-align: center;
+  padding: 6px 0 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  margin-bottom: 6px;
+}
+.csk__logo {
+  font-family: var(--font-heading);
+  font-size: 8px;
+  font-weight: 900;
+  color: var(--cyan);
+  letter-spacing: 0.1em;
+}
+.csk__header-sub {
+  font-size: 5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+.csk__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  flex: 1;
+}
+.csk__item {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 5px;
+}
+.csk__cart-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 8px;
+  background: linear-gradient(135deg, var(--cyan), var(--purple));
+  border-radius: 5px;
+  margin-top: 5px;
+  font-size: 6px;
+  font-weight: 700;
+  color: #fff;
+  font-family: var(--font-heading);
+}
+.csk__cart-total {
+  font-weight: 900;
+}
+
+/* Details panel */
+.casestudy__details {
+  padding: 56px 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.casestudy__details-title {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.casestudy__details-desc {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 0.95rem;
+  margin-bottom: 24px;
+}
+
+.casestudy__store-buttons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+}
+
+.casestudy__store-badge {
+  display: block;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.casestudy__store-badge:hover {
+  transform: translateY(-3px) scale(1.02);
+}
+
+.store-badge-img {
+  height: 44px;
+  width: auto;
+  border-radius: 6px;
+}
+
+.store-badge-img--play {
+  /* Google Play badge usually has internal padding/border that makes it look smaller than App Store, 
+     so we adjust slightly if needed, but standardizing height usually works well. */
+  height: 44px;
+}
+
+.casestudy__secondary-cta {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.casestudy__secondary-cta:hover {
+  color: var(--primary-color);
+  transform: translateX(5px);
+}
+
+.casestudy__highlights {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.casestudy__highlight {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.casestudy__highlight-value {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.casestudy__highlight-label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.casestudy__tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.casestudy__tag {
+  padding: 5px 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-glass);
+  border-radius: 100px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 1024px) {
+  .casestudy__feature {
+    grid-template-columns: 1fr;
+  }
+  .casestudy__mockup-area {
+    min-height: 400px;
+  }
+  .casestudy__details {
+    padding: 40px 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .casestudy__platforms {
+    flex-direction: column;
+  }
+  .casestudy__device--dashboard {
+    width: 240px;
+    right: -40px;
+  }
+  .casestudy__highlights {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .casestudy__details {
+    padding: 28px 24px;
+  }
+}
